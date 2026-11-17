@@ -30,6 +30,6 @@ Decide first, run agent sessions in parallel, review rather than retype, and kee
 
 Three fixed-price ways to start: **Offline AI Setup**, **AI Tool Security Review** and **Agent Workflow Setup**. Scope and price are agreed before any work starts: [see the offers](https://bonham.tech/#offers).
 
-🌐 [bonham.tech](https://bonham.tech) · ✉️ matt@bonham.tech · 💜 [Sponsor the open-source work](https://github.com/sponsors/Bonham-Technologies)
+🌐 [bonham.tech](https://bonham.tech) · ✉️ support@bonham.tech · 💜 [Sponsor the open-source work](https://github.com/sponsors/Bonham-Technologies)
 
 <sub>Bonham Technologies, LLC · Utah, USA. Not affiliated with Bonham Technologies, Inc. (Huntsville, AL).</sub>
