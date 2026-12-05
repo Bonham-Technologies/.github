@@ -16,10 +16,10 @@ One engineer managing a fleet of coding agents, building the tools people ask fo
 
 | | | |
 |---|---|---|
-| **[ESCAPESUITE](https://www.escapesuite.io)** | Privacy-first screen recorder and video editor that runs entirely in the browser. Apache-2.0, no accounts, no uploads; airgapped single-file builds. | [repo](https://github.com/Bonham-Technologies/ESCAPESUITE) · live |
-| **[Coglossa](https://coglossa.com)** | Multi-agent translation pipeline: translators, reviewer, judge and round-trip check on different models, against any OpenAI-compatible backend. | in development |
-| **[Corelata](https://corelata.com)** | Analytic reports from an agent team: value gate → writer → conveyance reviewer → compliance auditor that never edits. ICD 203 standards pack, customer-replaceable. | private demo |
-| **[Unvarnish](https://unvarnish.com)** | Agentic code review, built for the AI-enabled tools popping up in companies and just as happy on a traditional codebase. | in development |
+| **[ESCAPESUITE](https://escapesuite.tech)** | Privacy-first screen recorder and video editor that runs entirely in the browser. Apache-2.0, no accounts, no uploads; airgapped single-file builds. | [repo](https://github.com/Bonham-Technologies/ESCAPESUITE) · live |
+| **[Coglossa](https://coglossa.tech)** | Multi-agent translation pipeline: translators, reviewer, judge and round-trip check on different models, against any OpenAI-compatible backend. | in development |
+| **[Corelata](https://corelata.tech)** | Analytic reports from an agent team: value gate → writer → conveyance reviewer → compliance auditor that never edits. ICD 203 standards pack, customer-replaceable. | private demo |
+| **[Unvarnish](https://unvarnish.tech)** | Agentic code review, built for the AI-enabled tools popping up in companies and just as happy on a traditional codebase. | in development |
 | **Wickmill** | Agent orchestration as a world: characters with a role, a model and tools; buildings where they work; a map you can watch run. | in design |
 
 ### How we work
